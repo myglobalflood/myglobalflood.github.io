@@ -47,7 +47,7 @@ export default function PeoplePage() {
                   </div>
                 </div>
                 <dl className="profile-meta glass-panel">
-                  <div><dt>Appointment</dt><dd>Lecturer since June 2022</dd></div>
+                  <div><dt>Appointment</dt><dd>Associate Professor since June 2026</dd></div>
                   <div><dt>Affiliation</dt><dd>Lanzhou University</dd></div>
                   <div><dt>Education</dt><dd>Ph.D., UCAS · M.Eng. &amp; B.Eng., Hohai University</dd></div>
                   <div><dt>Office</dt><dd>Guanyun Building 1025</dd></div>
