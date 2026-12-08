@@ -28,7 +28,7 @@ export default function PeoplePage() {
                     <p className="eyebrow">People · Principal Investigator</p>
                     <h1 id="faculty-title">Jie Wang <span className="zh-copy" lang="zh-CN">王杰</span></h1>
                     <p className="profile-role">
-                      Lecturer · Professional Master&apos;s Supervisor<br />
+                      Associate Professor · Professional Master&apos;s Supervisor<br />
                       Institute of Hydrology and Water Resources Engineering
                     </p>
                     <p className="profile-bio">
