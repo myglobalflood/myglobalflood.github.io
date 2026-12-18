@@ -90,6 +90,13 @@ export const openData = [
 ];
 
 export const publications = [
+    {
+    year: "2026",
+    title: "Navigating Cold and Arid Flood Challenges: Insights from Integrated Modeling and Multi-Objective Optimization",
+    authors: "Wang J, Yun X, Zhang S, Zhao Q, Chang Y, Shangguan D, Ding Y",
+    journal: "Environmental Modelling & Software · 209, 107284",
+    href: "https://doi.org/10.1016/j.envsoft.2026.107284",
+  },
   {
     year: "2026",
     title: "Multiscale Spatiotemporal Variations of Ecosystem Water Limitation and Its Divergent Drivers on the Tibetan Plateau",
