@@ -7,6 +7,13 @@ export const news = [
     source: "National Tibetan Plateau Data Center",
     href: "https://data.tpdc.ac.cn/zh-hans/news/636d7300-e15a-4967-b72d-9ca2aed3e483",
   },
+    {
+    date: "2026-12-19",
+    title: "A New Breakthrough in Flood Simulation in Cold and Arid Regions: Integrating Hydrological-Hydrodynamic Models with the MO-MPGA Multi-Objective Optimization Framework",
+    titleZh: "寒旱区洪水模拟新突破：集成水文-水动力模型与 MO-MPGA 多目标优化框架",
+    source: "Flood & Global Change",
+    href: "https://mp.weixin.qq.com/s/HdmAt1kepDcVQQ5Pb0E8YQ",
+  },
 ];
 
 export const currentMembers = [
